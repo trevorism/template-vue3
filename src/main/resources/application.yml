@@ -2,6 +2,7 @@ micronaut:
   application:
     name: template-vue3
   server:
+    thread-selection: AUTO
     http-to-https-redirect: true
   security:
     enabled: true
