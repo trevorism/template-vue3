@@ -1,6 +1,6 @@
 runtime: java25
 service: template-vue3
-entrypoint: java -jar template-vue3-all.jar
+entrypoint: java -XX:TieredStopAtLevel=1 -XX:AOTCache=app.aot -jar template-vue3-all.jar
 handlers:
   - url: /.*
     secure: always
